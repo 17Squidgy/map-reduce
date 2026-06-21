@@ -1,0 +1,4 @@
+compgraph.egg-info/
+__pycache__/
+*.pyc
+resources/extract_me.tgz
