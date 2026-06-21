@@ -2,7 +2,7 @@
 
 A computation graph library for processing tables as streams of dictionaries.
 
-Project from [Yandex SHAD](https://dataschool.yandex.com/).
+Project from [Yandex School of Data Analysis](https://dataschool.yandex.com/).
 
 ---
 
